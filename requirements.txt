@@ -1,0 +1,22 @@
+# LLM & AI Agent Frameworks
+langchain-google-genai
+langchain==0.1.12
+openai==1.14.1
+llama-index   # automatically installs the latest version
+
+# Backend (API)
+fastapi==0.109.2
+uvicorn==0.27.0.post1
+
+# Database
+sqlalchemy==2.0.27
+sqlite-utils==3.35
+
+# Task Scheduling (For Reminders)
+apscheduler==3.10.4
+
+# CLI Interaction (Optional)
+typer==0.9.0
+
+# Streamlit UI (Optional)
+streamlit==1.31.1
