@@ -9,8 +9,8 @@ fastapi==0.109.2
 uvicorn==0.27.0.post1
 
 # Database
-sqlalchemy==2.0.27
-sqlite-utils==3.35
+pymongo
+mongoengine
 
 # Task Scheduling (For Reminders)
 apscheduler==3.10.4
