@@ -33,7 +33,7 @@ else:
     username = st.text_input("Enter your name:")
     intake = st.number_input("Water intake (ml):", min_value=0, step=100)
 
-    if st.button("Log Intake"):
+    if st.button("Intake"):
         if username and intake > 0:
             log_intake(username, intake)
             st.success(f"Logged {intake} ml for {username}")
@@ -73,5 +73,3 @@ else:
             total_today = df["intake_ml"].sum()
             summary = st.session_state.agent.analyze_intake(total_today)
             st.success(f"Daily Summary: {summary}")
-        else:
-            st.warning("No intake history found. Start logging your water intake.")

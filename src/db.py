@@ -50,7 +50,7 @@ def log_intake(username: str, intake_ml: int):
         user_obj = User(user_id=username).save()
 
     water_log = WaterLog(user=user_obj, username=user_obj.user_id, intake_ml=intake_ml).save()
-    print(f"✅ Logged {intake_ml}ml for {username} at {water_log.date}")
+    print(f" Logged {intake_ml}ml for {username} at {water_log.date}")
     return water_log
 
 def get_intake_history(username: str):
